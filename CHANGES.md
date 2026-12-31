@@ -4,6 +4,10 @@ moodle-local_bulkenrol
 Changes
 -------
 
+### Unreleased
+
+* 2026-12-31 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
 ### v5.3-r3
 
 * 2026-11-15 - Bugfix: Do not add the bulk enrolment menu item to the course navigation and do not allow to access the bulk enrolment page if the enrolment plugin setting is not set or the configured enrolment method is not installed anymore. Until now, the bulk enrolment ended with a fatal error in this case.
